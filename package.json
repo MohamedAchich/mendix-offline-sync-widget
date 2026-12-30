@@ -1,0 +1,24 @@
+{
+  "name": "offline-sync-banner",
+  "widgetName": "OfflineSyncBanner",
+  "version": "1.0.0",
+  "description": "Mendix native pluggable widget that shows the offline sync state of a field-inspection app and runs the sync nanoflow.",
+  "copyright": "© Mohamed Achich 2026",
+  "author": "Mohamed Achich",
+  "license": "MIT",
+  "packagePath": "com.mohamedachich",
+  "config": {
+    "projectPath": "./tests/testProject",
+    "mendixHost": "http://localhost:8080",
+    "developmentPort": 3000
+  },
+  "scripts": {
+    "build": "pluggable-widgets-tools build:native",
+    "release": "pluggable-widgets-tools release:native",
+    "lint": "pluggable-widgets-tools lint",
+    "test": "pluggable-widgets-tools test:unit:native"
+  },
+  "devDependencies": {
+    "@mendix/pluggable-widgets-tools": "^11.16.2"
+  }
+}
